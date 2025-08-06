@@ -1,0 +1,1 @@
+// JavaScript for smooth transitions and UI interactions
